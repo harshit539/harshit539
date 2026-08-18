@@ -33,12 +33,11 @@
 
 ### 🔥 GitHub Streak
 
-<img src="https://streak-stats.demolab.com?user=harshit539&theme=tokyonight&hide_border=true" />
+<img src="https://streak-stats.demolab.com/?user=harshit539&theme=tokyonight&hide_border=true" />
 
 ---
 
 ### 🤝 Connect With Me
-
 <p>
 <a href="https://www.linkedin.com/in/harshit-gupta28">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
