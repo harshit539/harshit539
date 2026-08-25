@@ -42,11 +42,6 @@
 
 ---
 
-### 🤝 Connect With Me
-<p align="center"> <a href="https://www.linkedin.com/in/harshit-gupta28" target="_blank"> <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /> </a> </p>
-
----
-
 <p align="center">⭐ Thanks for visiting my profile!</p> <p align="center"> <img src="https://komarev.com/ghpvc/?username=harshit539&color=00D9FF&style=flat" alt="Profile views" /> </p>
 
 </div>
